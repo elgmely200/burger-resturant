@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Customer Info - Burger House</title>
+<link rel="stylesheet" href="customer.css">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/flatpickr/dist/flatpickr.min.css">
+</head>
+<body>
+
+<section class="customer-info">
+  <div class="form-container">
+    <h1>🍔 Burger House</h1>
+    <h2>معلومات العميل</h2>
+
+    <form id="customerForm" >
+      <label>اسم العميل</label>
+      <input type="text" id="name" placeholder="اكتب اسمك" required>
+
+      <label>رقم الهاتف</label>
+      <input type="tel" id="phone" name="phone" placeholder="مثال: 01012345678" required>
+
+      <label>العنوان</label>
+      <input type="text" id="address" placeholder="المنطقة / الحي" required>
+
+      <label>الشارع</label>
+      <input type="text" id="street" placeholder="اسم الشارع" required>
+
+      <label>العمارة</label>
+      <input type="text" id="building" placeholder="رقم العمارة" required>
+
+      <label>الدور</label>
+      <input type="text" id="floor" placeholder="رقم الدور" required>
+
+      <label>الوقت المفضل لاستلام الأوردر</label>
+      <input type="text" id="time" class="timepicker" placeholder="مثال: 03:30 PM" required>
+
+      <button type="submit">Order Now</button>
+    </form>
+  </div>
+</section>
+
+<script src="https://cdn.jsdelivr.net/npm/flatpickr"></script>
+<script src="customer.js"></script>
+
+</body>
+</html>
