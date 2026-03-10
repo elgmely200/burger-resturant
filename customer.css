@@ -1,0 +1,88 @@
+* {
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family: Arial, sans-serif;
+}
+
+body {
+    min-height:100vh;
+    background: url(images/background.jfif) no-repeat center center fixed;
+    background-size: cover;
+    color: white;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+}
+
+.customer-info {
+    width:100%;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+}
+
+.form-container {
+    background: rgba(0,0,0,0.6);
+    padding:40px;
+    border-radius:20px;
+    width:350px;
+    text-align:center;
+    box-shadow:0 0 25px black;
+}
+
+.form-container h1 {
+    font-size:32px;
+    color:#ffcc00;
+    margin-bottom:10px;
+}
+
+.form-container h2 {
+    font-size:24px;
+    margin-bottom:30px;
+}
+
+.form-container label {
+    display:block;
+    text-align:right;
+    margin:10px 0 5px 0;
+    font-weight:bold;
+}
+
+.form-container input {
+    width:100%;
+    padding:12px;
+    margin-bottom:15px;
+    border-radius:10px;
+    border:none;
+    outline:none;
+}
+
+.form-container input:focus {
+    outline:2px solid #ffcc00;
+    background:white;
+    color:black;
+}
+
+.form-container button {
+    background:#ffcc00;
+    border:none;
+    padding:15px;
+    width:100%;
+    border-radius:25px;
+    font-size:18px;
+    cursor:pointer;
+    transition:0.3s;
+}
+
+.form-container button:hover {
+    background:white;
+    color:black;
+}
+
+@media (max-width:500px){
+    .form-container{
+        width: 90%;
+        padding:30px;
+    }
+}
